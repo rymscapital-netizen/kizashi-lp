@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kizashi.ai"),
+  metadataBase: new URL("https://souou-estate.com/kizashi/"),
   title: "兆 Kizashi | 不動産投資家向けAI通知・自動化サービス",
   description:
     "AIが膨大な物件情報を24時間監視し、条件に合う出物の兆しを誰よりも早く届ける不動産投資家向けAI通知・自動化サービス。",
