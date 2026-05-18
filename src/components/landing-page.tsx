@@ -244,7 +244,7 @@ function DeviceMockup() {
             style={{ backgroundImage: "linear-gradient(180deg, rgba(5,5,5,.02), rgba(5,5,5,.2)), url('images/property-midrise.png')" }}
             aria-hidden="true"
           />
-          <p className="text-[11px] text-ivory/55">利回り 10.2% / AIスコア 91</p>
+          <p className="text-[11px] text-ivory/55">利回り 8.4% / AIスコア 88</p>
           <button className="mt-3 w-full rounded-sm bg-gold py-2 text-[11px] font-semibold text-black">詳細確認</button>
         </div>
       </motion.div>
