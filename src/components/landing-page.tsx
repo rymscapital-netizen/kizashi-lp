@@ -164,8 +164,8 @@ function ComingSoonButton({ onClick, variant = "gold" }: { onClick: () => void; 
 
 function DeviceMockup() {
   const alerts = [
-    ["新着", "世田谷区 RC一棟", "11.8%", "AI 92", "images/property-rc.png"],
-    ["値下げ", "横浜市 一棟MS", "9.6%", "AI 88", "images/property-midrise.png"],
+    ["新着", "世田谷区 RC一棟", "5.6%", "AI 92", "images/property-rc.png"],
+    ["値下げ", "横浜市 一棟MS", "8.4%", "AI 88", "images/property-midrise.png"],
     ["再掲載", "川崎市 AP", "10.4%", "AI 84", "images/property-lowrise.png"],
     ["自動化", "資料請求候補", "優先度A", "3件", "images/property-rc.png"]
   ];
