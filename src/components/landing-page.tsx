@@ -164,10 +164,10 @@ function ComingSoonButton({ onClick, variant = "gold" }: { onClick: () => void; 
 
 function DeviceMockup() {
   const alerts = [
-    ["新着", "世田谷区 RC一棟", "11.8%", "AI 92"],
-    ["値下げ", "横浜市 一棟MS", "9.6%", "AI 88"],
-    ["再掲載", "川崎市 AP", "10.4%", "AI 84"],
-    ["自動化", "資料請求候補", "優先度A", "3件"]
+    ["新着", "世田谷区 RC一棟", "11.8%", "AI 92", "images/property-rc.png"],
+    ["値下げ", "横浜市 一棟MS", "9.6%", "AI 88", "images/property-midrise.png"],
+    ["再掲載", "川崎市 AP", "10.4%", "AI 84", "images/property-lowrise.png"],
+    ["自動化", "資料請求候補", "優先度A", "3件", "images/property-rc.png"]
   ];
 
   return (
@@ -206,10 +206,14 @@ function DeviceMockup() {
                 <span className="rounded-full border border-gold/35 px-2 py-1 text-[10px] text-gold">LIVE</span>
               </div>
               <div className="grid grid-cols-2 gap-3">
-                {alerts.map(([tag, title, yieldRate, score]) => (
+                {alerts.map(([tag, title, yieldRate, score, image]) => (
                   <div key={title} className="rounded-md border border-white/10 bg-white/[0.045] p-3">
-                    <div className="mb-3 h-16 rounded bg-gradient-to-br from-zinc-800 via-zinc-700 to-zinc-950">
-                      <div className="h-full rounded bg-[linear-gradient(135deg,rgba(212,175,55,.18),transparent_45%),repeating-linear-gradient(90deg,transparent_0_12px,rgba(255,255,255,.06)_12px_13px)]" />
+                    <div
+                      className="mb-3 aspect-[4/3] rounded bg-cover bg-center shadow-[inset_0_0_0_1px_rgba(255,255,255,.08)]"
+                      style={{ backgroundImage: `linear-gradient(180deg, rgba(5,5,5,.04), rgba(5,5,5,.22)), url('${image}')` }}
+                      aria-hidden="true"
+                    >
+                      <div className="h-full rounded bg-[linear-gradient(135deg,rgba(212,175,55,.1),transparent_45%)]" />
                     </div>
                     <div className="mb-2 flex items-center justify-between">
                       <span className="rounded-sm bg-gold px-1.5 py-0.5 text-[10px] font-semibold text-black">{tag}</span>
@@ -235,7 +239,11 @@ function DeviceMockup() {
             <Bell className="h-4 w-4 text-gold" />
           </div>
           <p className="text-xs font-semibold text-ivory">値下げ通知</p>
-          <div className="my-3 h-24 rounded bg-gradient-to-br from-zinc-700 via-zinc-900 to-black" />
+          <div
+            className="my-3 aspect-[4/3] rounded bg-cover bg-center shadow-[inset_0_0_0_1px_rgba(255,255,255,.08)]"
+            style={{ backgroundImage: "linear-gradient(180deg, rgba(5,5,5,.02), rgba(5,5,5,.2)), url('images/property-midrise.png')" }}
+            aria-hidden="true"
+          />
           <p className="text-[11px] text-ivory/55">利回り 10.2% / AIスコア 91</p>
           <button className="mt-3 w-full rounded-sm bg-gold py-2 text-[11px] font-semibold text-black">詳細確認</button>
         </div>
